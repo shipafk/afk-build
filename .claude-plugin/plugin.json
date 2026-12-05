@@ -21,5 +21,8 @@
     "agentic-coding",
     "milestones",
     "planning"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/shipafk/afk-build/blob/main/docs/how-it-works.md",
+  "supportUrl": "https://github.com/shipafk/afk-build/issues"
 }
