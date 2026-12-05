@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping. Keep afk-build small and boring.
+Thanks for helping. Keep afk-build small and boring. New here? Look for issues labelled `good first issue`, or ask in [Discussions](https://github.com/shipafk/afk-build/discussions).
 
 1. Run the checks before you open a pull request:
    ```bash

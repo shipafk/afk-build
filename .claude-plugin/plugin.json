@@ -2,9 +2,24 @@
   "name": "afk-build",
   "version": "0.1.0",
   "description": "Take a product from idea to finished code through long unattended Claude Code runs: spec interview, milestone plans, and a runner that tests, builds, reviews and commits one slice at a time.",
-  "author": { "name": "shipafk" },
+  "author": {
+    "name": "shipafk"
+  },
   "homepage": "https://github.com/shipafk/afk-build",
   "repository": "https://github.com/shipafk/afk-build",
   "license": "MIT",
-  "keywords": ["autonomous", "unattended", "spec", "tdd", "runner"]
+  "keywords": [
+    "autonomous",
+    "unattended",
+    "overnight",
+    "spec-driven",
+    "tdd",
+    "test-driven",
+    "subagents",
+    "runner",
+    "code-review",
+    "agentic-coding",
+    "milestones",
+    "planning"
+  ]
 }

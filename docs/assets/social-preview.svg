@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26215c"/>
+      <stop offset="1" stop-color="#0b1022"/>
+    </linearGradient>
+    <mask id="crescent">
+      <rect width="1280" height="640" fill="#fff"/>
+      <circle cx="281" cy="254" r="128" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1150" cy="90" r="5" fill="#c7d2fe"/>
+  <circle cx="1210" cy="170" r="3.5" fill="#c7d2fe"/>
+  <circle cx="1080" cy="60" r="3" fill="#c7d2fe" opacity="0.8"/>
+  <circle cx="218" cy="307" r="149" fill="#fbbf24" mask="url(#crescent)"/>
+  <path d="M239 407 L302 470 L433 334" fill="none" stroke="#0b1022" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M239 407 L302 470 L433 334" fill="none" stroke="#34d399" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#f8fafc">
+    <text x="520" y="230" font-size="92" font-weight="700">afk-build</text>
+    <text x="522" y="300" font-size="38" fill="#e2e8f0">Idea to tested, reviewed, committed code</text>
+    <text x="522" y="348" font-size="38" fill="#e2e8f0">while you are away from the keyboard.</text>
+    <text x="522" y="430" font-size="26" fill="#a5b4fc">A Claude Code plugin: spec interview, milestone plans,</text>
+    <text x="522" y="466" font-size="26" fill="#a5b4fc">and an unattended runner with test-first subagents.</text>
+  </g>
+  <text x="522" y="560" font-family="Menlo, Monaco, monospace" font-size="24" fill="#34d399">github.com/shipafk/afk-build</text>
+  <text x="1210" y="560" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#94a3b8">MIT</text>
+</svg>

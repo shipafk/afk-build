@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="438" viewBox="0 0 900 438" role="img" aria-label="Terminal: a real afk-build run of one slice, from preflight to a reviewed commit">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;white-space:pre}@keyframes l0{0%,2.50%{opacity:0}2.90%,97%{opacity:1}100%{opacity:0}}.l0{animation:l0 16.0s linear infinite}@keyframes l1{0%,6.21%{opacity:0}6.61%,97%{opacity:1}100%{opacity:0}}.l1{animation:l1 16.0s linear infinite}@keyframes l2{0%,9.92%{opacity:0}10.32%,97%{opacity:1}100%{opacity:0}}.l2{animation:l2 16.0s linear infinite}@keyframes l3{0%,13.63%{opacity:0}14.03%,97%{opacity:1}100%{opacity:0}}.l3{animation:l3 16.0s linear infinite}@keyframes l4{0%,17.34%{opacity:0}17.74%,97%{opacity:1}100%{opacity:0}}.l4{animation:l4 16.0s linear infinite}@keyframes l5{0%,21.05%{opacity:0}21.45%,97%{opacity:1}100%{opacity:0}}.l5{animation:l5 16.0s linear infinite}@keyframes l6{0%,24.77%{opacity:0}25.17%,97%{opacity:1}100%{opacity:0}}.l6{animation:l6 16.0s linear infinite}@keyframes l7{0%,28.48%{opacity:0}28.88%,97%{opacity:1}100%{opacity:0}}.l7{animation:l7 16.0s linear infinite}@keyframes l8{0%,32.19%{opacity:0}32.59%,97%{opacity:1}100%{opacity:0}}.l8{animation:l8 16.0s linear infinite}@keyframes l9{0%,35.90%{opacity:0}36.30%,97%{opacity:1}100%{opacity:0}}.l9{animation:l9 16.0s linear infinite}@keyframes l10{0%,39.61%{opacity:0}40.01%,97%{opacity:1}100%{opacity:0}}.l10{animation:l10 16.0s linear infinite}@keyframes l11{0%,43.32%{opacity:0}43.72%,97%{opacity:1}100%{opacity:0}}.l11{animation:l11 16.0s linear infinite}@keyframes l12{0%,47.03%{opacity:0}47.43%,97%{opacity:1}100%{opacity:0}}.l12{animation:l12 16.0s linear infinite}@keyframes l13{0%,50.74%{opacity:0}51.14%,97%{opacity:1}100%{opacity:0}}.l13{animation:l13 16.0s linear infinite}@keyframes l14{0%,54.45%{opacity:0}54.85%,97%{opacity:1}100%{opacity:0}}.l14{animation:l14 16.0s linear infinite}@keyframes l15{0%,58.16%{opacity:0}58.56%,97%{opacity:1}100%{opacity:0}}.l15{animation:l15 16.0s linear infinite}</style>
+<rect width="900" height="438" rx="10" fill="#0f1426"/>
+<rect width="900" height="32" rx="10" fill="#1c2340"/><rect y="22" width="900" height="10" fill="#1c2340"/>
+<circle cx="20" cy="16" r="5.5" fill="#f87171"/><circle cx="38" cy="16" r="5.5" fill="#fbbf24"/><circle cx="56" cy="16" r="5.5" fill="#34d399"/>
+<text x="450" y="21" text-anchor="middle" fill="#94a3b8" style="font-size:12px">examples/hello-cli: the supervised first slice</text>
+<text class="l0" x="22" y="56" fill="#fbbf24">$ ./afk --only M0-1</text>
+<text class="l1" x="22" y="77" fill="#94a3b8">[18:39:30] preflight: tester (canary) starting</text>
+<text class="l2" x="22" y="98" fill="#86efac">[18:39:37] preflight OK: Claude Code 2.1.337, mode auto, login, agent and CLAUDE.md all work</text>
+<text class="l3" x="22" y="119" fill="#94a3b8">[18:39:37] .: working on branch autorun/M0</text>
+<text class="l4" x="22" y="140" fill="#94a3b8">[18:39:37] M0-1: tester (tests) starting</text>
+<text class="l5" x="22" y="161" fill="#86efac">[18:40:03] M0-1: tester (tests) -&gt; ok (turns 3, est $0.09, denials 0)</text>
+<text class="l6" x="22" y="182" fill="#94a3b8">[18:40:03] M0-1: builder (build1) starting</text>
+<text class="l7" x="22" y="203" fill="#86efac">[18:40:21] M0-1: builder (build1) -&gt; ok (turns 4, est $0.07, denials 0)</text>
+<text class="l8" x="22" y="224" fill="#a5b4fc">[18:40:21] M0-1: gate: python3 -m unittest discover -s tests -q</text>
+<text class="l9" x="22" y="245" fill="#94a3b8">[18:40:21] M0-1: reviewer (review1) starting</text>
+<text class="l10" x="22" y="266" fill="#86efac">[18:40:48] M0-1: reviewer (review1) -&gt; ok (turns 4, est $0.16, denials 0)</text>
+<text class="l11" x="22" y="287" fill="#34d399" font-weight="700">[18:40:48] M0-1: DONE, committed c5448ac on autorun/M0</text>
+<text class="l12" x="22" y="308" fill="#e2e8f0"></text>
+<text class="l13" x="22" y="329" fill="#fbbf24">$ git log --oneline autorun/M0</text>
+<text class="l14" x="22" y="350" fill="#e2e8f0">c5448ac F-01: Greet a name</text>
+<text class="l15" x="22" y="371" fill="#e2e8f0">0b1f399 Initial commit</text>
+<text x="22" y="422" fill="#64748b" style="font-size:12px">Real run with Claude Code 2.1.337 (tester and builder: sonnet, reviewer: opus). 1 min 18 s, shown sped up.</text>
+</svg>

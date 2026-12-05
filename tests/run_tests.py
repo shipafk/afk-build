@@ -855,7 +855,14 @@ def static_checks():
           mk["name"] == "afk-build" and mk["plugins"][0]["name"] == pl["name"] == "afk-build"
           and mk["plugins"][0]["source"] == "./" and pl["version"] == "0.1.0" and mk["plugins"][0].get("version", "0.1.0") == "0.1.0")
     readme = (REPO / "README.md").read_text()
-    check("README: fits one screen (60 lines or fewer)", len(readme.splitlines()) <= 60, len(readme.splitlines()))
+    check("README: 150 lines or fewer", len(readme.splitlines()) <= 150, len(readme.splitlines()))
+    links = re.findall(r'(?:\]\(|src="|href=")([^)"#\s]+)', readme)
+    local = [l for l in links if not l.startswith(("http://", "https://", "mailto:"))]
+    missing = [l for l in local if not (REPO / l).exists()]
+    check("README: every relative link and image exists", local and not missing, missing)
+    icon = (REPO / ".claude-plugin" / "icon.png").read_bytes()
+    w, h = int.from_bytes(icon[16:20], "big"), int.from_bytes(icon[20:24], "big")
+    check("plugin icon: a square PNG of 512 to 2048 px", icon[:8] == b"\x89PNG\r\n\x1a\n" and w == h and 512 <= w <= 2048, (w, h))
     check("mock: executable", os.access(MOCK, os.X_OK))
 
 
