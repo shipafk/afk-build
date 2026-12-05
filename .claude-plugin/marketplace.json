@@ -1,0 +1,14 @@
+{
+  "name": "afk-build",
+  "description": "afk-build: idea to finished code through long unattended Claude Code runs.",
+  "owner": { "name": "shipafk" },
+  "plugins": [
+    {
+      "name": "afk-build",
+      "source": "./",
+      "description": "Spec interview, milestone plans, and an unattended runner that builds, tests, reviews and commits one slice at a time.",
+      "version": "0.1.0",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_about": "One milestone. The planning step writes this file; keys starting with _ are ignored. Field guide: docs/how-it-works.md in the afk-build repo.",
+  "milestone": "M0",
+  "slices": [
+    {
+      "id": "M0-1",
+      "title": "First feature, tests first",
+      "repo": ".",
+      "features": ["F-01"],
+      "spec_refs": ["3.2", "3.3"],
+      "depends_on": [],
+      "paths": ["src/**", "tests/**"],
+      "gate": ["python3 -m unittest discover -s tests -q"],
+      "notes": "Per-slice gates are quick, scoped checks. The full Definition of done runs once, as milestone_gate."
+    },
+    {
+      "id": "M0-2",
+      "title": "Second feature, checked by a test script built in M0-1",
+      "repo": ".",
+      "features": ["F-02"],
+      "depends_on": ["M0-1"],
+      "tester": false,
+      "paths": ["src/**"],
+      "gate": ["python3 -m unittest discover -s tests -q"]
+    },
+    {
+      "id": "M0-3",
+      "kind": "human",
+      "title": "Owner tries the result",
+      "depends_on": ["M0-2"],
+      "wait_for": ["autorun/signoff/M0-check.txt"],
+      "notes": "Try it on the branch autorun/M0, then create autorun/signoff/M0-check.txt (any text) to continue."
+    }
+  ],
+  "milestone_gate": {
+    ".": ["python3 -m unittest discover -s tests -q"]
+  }
+}

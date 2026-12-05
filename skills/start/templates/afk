@@ -1,0 +1,8 @@
+#!/bin/sh
+# Runs this project's unattended runner (made by afk-build). Try: ./afk --help
+root=$(cd "$(dirname "$0")" && pwd)
+if command -v caffeinate >/dev/null 2>&1; then
+  # macOS: keep the machine from idle-sleeping while the runner works.
+  exec caffeinate -i python3 "$root/autorun/autorun.py" --workspace "$root" "$@"
+fi
+exec python3 "$root/autorun/autorun.py" --workspace "$root" "$@"

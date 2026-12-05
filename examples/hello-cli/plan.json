@@ -1,0 +1,31 @@
+{
+  "_about": "Sample plan for hello-cli: one milestone, two slices.",
+  "milestone": "M0",
+  "slices": [
+    {
+      "id": "M0-1",
+      "title": "Greet a name",
+      "repo": ".",
+      "features": ["F-01"],
+      "spec_refs": ["3.3", "6.1"],
+      "depends_on": [],
+      "paths": ["hello.py", "tests/**"],
+      "gate": ["python3 -m unittest discover -s tests -q"],
+      "notes": "Tests go in tests/test_hello.py and import greet from hello.py (run from the repo root). Q-01 default: print names as typed."
+    },
+    {
+      "id": "M0-2",
+      "title": "The --shout flag",
+      "repo": ".",
+      "features": ["F-02"],
+      "spec_refs": ["6.1"],
+      "depends_on": ["M0-1"],
+      "paths": ["hello.py", "tests/**"],
+      "gate": ["python3 -m unittest discover -s tests -q"],
+      "notes": "Use argparse; its default exit code for an unknown flag is 2."
+    }
+  ],
+  "milestone_gate": {
+    ".": ["python3 -m unittest discover -s tests -q"]
+  }
+}
