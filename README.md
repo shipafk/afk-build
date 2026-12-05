@@ -50,20 +50,19 @@ Whenever you are unsure, `/afk-build:start` names the one next step. To see it w
 ## How it works
 
 ```mermaid
-flowchart LR
-    I["/afk-build:start<br/>interview"] --> S[SPEC.md]
-    S --> P["plan one milestone<br/>you approve"]
-    P --> J[plan.json]
-    J --> T
-    subgraph R["./afk runs one slice at a time, a fresh session per step"]
-        T["tester<br/>writes failing tests"] --> B["builder<br/>makes them pass"]
-        B --> G{"runner checks<br/>gate, paths, secrets"}
+flowchart TD
+    I["/afk-build:start: interview"] --> S["SPEC.md"]
+    S --> P["plan one milestone, you approve"]
+    P --> T
+    subgraph R["./afk: one slice at a time, a fresh Claude session per step"]
+        T["tester writes failing tests"] --> B["builder makes them pass"]
+        B --> G{"runner checks gate, paths, secrets"}
         G -- fail --> B
-        G -- ok --> V{"reviewer<br/>read-only"}
+        G -- ok --> V{"reviewer, read-only"}
         V -- FAIL --> B
     end
-    V -- PASS --> C["commit on<br/>autorun/milestone"]
-    B -. unsure .-> Q["question in<br/>autorun/INBOX.md"]
+    V -- PASS --> C["commit on autorun/milestone"]
+    B -. unsure .-> Q["question in autorun/INBOX.md"]
 ```
 
 - **Spec first.** The interview produces `SPEC.md`: fixed decisions, milestones with gates, features with numbered acceptance criteria, a Definition of done made of exact commands, never-rules, and open questions with defaults.
